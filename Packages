@@ -80,3 +80,20 @@ Size: 67750
 MD5sum: cdc0e92c9779254eae06859322ca7219
 SHA256: 823e65369ee47ec010d73f84e2647bc62e2dc9e94a6d52d576d61ff5257c687d
 SHA512: 10ecd5452ac257c4897d802cf05520de54c4b3bc68a88ba4174324357589c2c8117ac4b51496bc8007750d332e9ceccbad71c43ddf9229d4f724128ef00e26d6
+
+Package: com.iconhold.layoutlock
+Name: IconHold
+Description: Locks Home Screen icon editing on iOS 12.
+Maintainer: IconHold
+Author: IconHold
+Section: Tweaks
+Depends: mobilesubstrate, preferenceloader, firmware (>= 12.0), firmware (<< 13.0)
+Architecture: iphoneos-arm
+Version: 1.0.0
+Installed-Size: 60
+Filename: ./debs/com.iconhold.layoutlock_1.0.0_iphoneos-arm.deb
+Size: 3178
+MD5sum: 7cc8d83892a6ae13415b71e229b2e4c7
+SHA256: 0557924f161ddc2b52174b6a7fc78c337179faaddae399bcb5f2de5b68659242
+SHA512: aa46bebf700472c8fdac3c858da4d820d8c8fb2d030dcf506b18f59faedf1ef67e7c8b27792ea84265764367b0b0b9daf5b3fabae5f11f42db44c26a9b0aa9f0
+
